@@ -1,5 +1,5 @@
 ### Simple example
-The below configuration exports the fields which defined under latency profile and print them out on the console once a TCP connection became close. you can check out other examples [here](/scripts/examples).
+The below configuration exports the fields which defined under latency profile and print them out on the console once a TCP connection became close. you can check out other examples [here](https://github.com/mehrdadrad/tcpdog/scripts/examples).
 ```yaml
 tracepoints:
   - name: sock:inet_sock_set_state
@@ -42,7 +42,7 @@ fields:
        math: OPTIONAL_MATH
        filter: OPTIONAL_FILTER
 ```
-### Define a egress profile
+### Define an egress profile
 ```yaml
 egress:
   EGRESS_PROFILE_NAME:
@@ -77,14 +77,26 @@ for more information I suggest you to check [this post](http://www.brendangregg.
 ```
 ### Valid egress types
 ```
-- grpc-pb
-- grpc-spb
-- kafka
-- console
-- jsonl
-- csv
+- grpc-pb : sending out the output to specific destination through gRPC protocol.
+- grpc-spb : sending out the output to specific destination through gRPC protocol with structpb.
+- kafka : producing the output to configured Kafka broker(s) through JSON or Protobuf or Struct Protobuf serialization. 
+- console : printing out the output to the console.
+- jsonl : storing the output to specific file with JSON Lines format.
+- csv : storing the output to specific file with CSV format.
 ```
 
+### Kafka config
+```yaml
+topic: TOPIC_NAME
+brokers:
+  - ADDRESS_PORT
+Serialization: json_OR_pb_OR_spb #default json
+Compression: gzip_OR_lz4_OR_snappy #default none
+RetryMax: MAX_RETRY #default 3
+RetryBackoff: BACKOFF_MS #default 250 milliseconds
+Workers: WORKER_NUMBER #default 2 in case of pb or spb serializations.
+TLSConfig: TLS_CONFIGURATION #check TLS Configuration section
+```
 
 
 
