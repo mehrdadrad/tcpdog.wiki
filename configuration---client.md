@@ -1,3 +1,28 @@
+### Simple example
+The below configuration exports the fields which defined under latency profile and print them out on the console once a TCP connection became close. you can check out other examples [here](/scripts/examples).
+```yaml
+tracepoints:
+  - name: sock:inet_sock_set_state
+    fields: latency
+    tcp_state: TCP_CLOSE
+    inet: [4,6]
+    egress: console
+
+fields:
+  latency:
+     - name: PID
+     - name: Task
+     - name: SAddr
+     - name: RTT
+     - name: TotalRetrans
+
+egress:
+  console:
+    type: console
+    config:
+      output: stdout  
+```
+
 ### Define a tracepoint
 
 ```yaml
@@ -50,6 +75,16 @@ for more information I suggest you to check [this post](http://www.brendangregg.
 - TCP_CLOSE_WAIT
 - TCP_ALL
 ```
+### Valid egress types
+```
+- grpc-pb
+- grpc-spb
+- kafka
+- console
+- jsonl
+- csv
+```
+
 
 
 
