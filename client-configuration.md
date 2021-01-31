@@ -32,7 +32,7 @@ tracepoints:
     tcp_state: VALID_TCP_STATE
     sample: SAMPLING_RATE
     inet: [IP_VERSION]
-    egress: OUTPUT_PROFILE
+    egress: EGRESS_PROFILE
 ```
 ### Define a fields profile
 ```yaml
@@ -90,12 +90,12 @@ for more information I suggest you to check [this post](http://www.brendangregg.
 topic: TOPIC_NAME
 brokers:
   - ADDRESS_PORT
-Serialization: json_OR_pb_OR_spb #default json
-Compression: gzip_OR_lz4_OR_snappy #default none
-RetryMax: MAX_RETRY #default 3
-RetryBackoff: BACKOFF_MS #default 250 milliseconds
-Workers: WORKER_NUMBER #default 2 in case of pb or spb serializations.
-TLSConfig: TLS_CONFIGURATION #check TLS Configuration section
+serialization: json_OR_pb_OR_spb #default json
+compression: gzip_OR_lz4_OR_snappy #default none
+retryMax: MAX_RETRY #default 3
+retryBackoff: BACKOFF_MS #default 250 milliseconds
+workers: WORKER_NUMBER #default 2 in case of pb or spb serializations.
+tlsConfig: TLS_CONFIGURATION #check TLS Configuration section
 ```
 
 
