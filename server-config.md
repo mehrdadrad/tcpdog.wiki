@@ -53,3 +53,16 @@ ingestion:
 Valid ingestion type
 - influxdb
 - elasticsearch
+
+### Define a flow
+
+``` yaml
+flow:
+  - ingress: INGRESS_PROFILE_NAME
+    ingestion: INGESTION_PROFILE_NAME
+    serialization: SERIALIZATION_TYPE
+```
+Valid serialization:
+- json
+- pb (protobuf)
+- spb (struct protobuf)
