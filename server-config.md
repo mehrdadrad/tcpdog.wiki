@@ -66,3 +66,19 @@ Valid serialization:
 - json
 - pb (protobuf)
 - spb (struct protobuf)
+
+### Define Geo / Maxmind
+```yaml
+geo:
+  type: "maxmind"
+  config:
+    path-city: PATH_TO_GeoLite2-City.mmdb
+    path-asn: PATH_TO_GeoLite2-ASN.mmdb
+    level: INFO_LEVEL
+```
+Valid info levels:
+- asn
+- city
+- city-asn
+- city-loc
+- city-loc-asn
