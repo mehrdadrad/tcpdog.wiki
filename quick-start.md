@@ -3,7 +3,7 @@
 2. Download the tcpdog agent from [here](https://github.com/mehrdadrad/tcpdog/releases/latest/download/tcpdog).
 3. Run tcpdog and if your host doesn't have any active TCP connection please try a simple curl like below from another terminal while the tcpdog is running.
 ```
-curl https://www.google.com
+curl -s https://www.google.com > /dev/null
 ```
 The tcpdog output on your terminal would be like below:
 ```
