@@ -95,9 +95,9 @@ compression: gzip_OR_lz4_OR_snappy #default none
 retryMax: MAX_RETRY #default 3
 retryBackoff: BACKOFF_MS #default 250 milliseconds
 workers: WORKER_NUMBER #default 2 in case of pb or spb serializations.
-tlsConfig: TLS_CONFIGURATION #check TLS Configuration section
+tlsConfig: TLS_CONFIGURATION #check TLS Config page.
 ```
-
+[TLS config](https://github.com/mehrdadrad/tcpdog/wiki/tls-config)
 
 
 
