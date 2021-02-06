@@ -82,3 +82,19 @@ Valid info levels:
 - city-asn
 - city-loc
 - city-loc-asn
+
+### Kafka config (consumer)
+```yaml
+config:
+  brokers:
+    - ADDRESS_PORT
+  version: KAFKA_VERSION # default 0.10.2.1 
+  topic: TOPIC_NAME
+  retryBackoff: BACKOFF_SEC # default 2 seconds
+  workers: WORKER_NUMBER # default 2 in case of pb or spb serializations.
+  tlsConfig: TLS_CONFIGURATION # check TLS Config page.
+```
+[TLS config](https://github.com/mehrdadrad/tcpdog/wiki/tls-config)
+
+Valid versions:
+0.8.2.0, 0.8.2.1, 0.8.2.2, 0.9.0.0, 0.9.0.1, 0.10.0.0, 0.10.0.1, 0.10.1.0, 0.10.1.1, 0.10.2.0, 0.10.2.1, 0.11.0.0, 0.11.0.1, 0.11.0.2, 1.0.0.0, 1.1.0.0, 1.1.1.0, 2.0.0.0, 2.0.1.0, 2.1.0.0, 2.2.0.0, 2.3.0.0, 2.4.0.0, 2.5.0.0
