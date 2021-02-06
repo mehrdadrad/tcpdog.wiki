@@ -1,6 +1,6 @@
 ### Quick Start (simple by command-line)
 1. Make sure you already have libbcc if not please check [here](https://github.com/mehrdadrad/tcpdog/wiki/install-bcc).
-2. Download the tcpdog agent from [here]().
+2. Download the tcpdog agent from [here](https://github.com/mehrdadrad/tcpdog/releases/latest/download/tcpdog).
 3. Run tcpdog and if your host doesn't have any active TCP connection please try a simple curl like below from another terminal while the tcpdog is running.
 ```
 curl https://www.google.com
@@ -18,10 +18,10 @@ usage: tcpdog options
 
 options:
 
-   --ipv4, -4   enable IPv4 address (default: true if IPv6 is false)
+   --ipv4, -4   enable IPv4 address (default: true if ipv6 is false)
    --ipv6, -6   enable IPv6 address (default: false)
    --tracepoint value, --tp value       tracepoint name (default: "sock:inet_sock_set_state")
-   --fields value, -f value     fields (default: "rtt,totalretrans,saddr,daddr,dport")
+   --fields value, -f value     tcp fields (default: "rtt,totalretrans,saddr,daddr,dport")
    --state value, -s value      tcp state (default: "TCP_CLOSE")
    --config value, -c value     path to a file in yaml format to read configuration
    --sample value, -a value     sample rate (default: 0)
