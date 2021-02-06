@@ -28,3 +28,4 @@ options:
    --workers value, -w value    number of workers (default: 1)
    --help, -h   show help (default: false)
 ```
+[Available TCP fields](https://github.com/mehrdadrad/tcpdog/wiki/metrics) and [tracepoints](https://github.com/mehrdadrad/tcpdog/wiki/tracepoints)
