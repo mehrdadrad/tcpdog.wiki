@@ -1,4 +1,4 @@
-
+* [quick start](https://github.com/mehrdadrad/tcpdog/wiki/quick-start)
 * [agent config](https://github.com/mehrdadrad/tcpdog/wiki/agent-config)
 * [server config](https://github.com/mehrdadrad/tcpdog/wiki/server-config)
 * [metrics](https://github.com/mehrdadrad/tcpdog/wiki/metrics)
