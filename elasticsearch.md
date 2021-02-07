@@ -41,7 +41,7 @@ config:
 
 ### Demo with docker [gRPC + Elasticsearch]
 
-Requirement: A Linux host (kernel versions 4.16) with the below:
+Requirement: A Linux host (kernel versions 4.16 or later) with the below:
 - [libbcc](https://github.com/mehrdadrad/tcpdog/wiki/install-bcc)
 - [docker](https://docs.docker.com/engine/install/)
 
@@ -98,4 +98,4 @@ If your server doesn't have any active TCP connections try the below simple curl
 ```
 curl www.google.com
 ```
-You should be able to see the ingested data at [Discover](http://localhost:5601/app/discover)
+You should be able to see the ingested data at Kibana >> [Discover](http://localhost:5601/app/discover)
