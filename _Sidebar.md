@@ -6,3 +6,4 @@
 * [install bcc](https://github.com/mehrdadrad/tcpdog/wiki/install-bcc)
 * [tls config](https://github.com/mehrdadrad/tcpdog/wiki/tls-config)
 * [elasticsearch](https://github.com/mehrdadrad/tcpdog/wiki/elasticsearch)
+* [influxdb](https://github.com/mehrdadrad/tcpdog/wiki/influxdb)
