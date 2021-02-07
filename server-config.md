@@ -72,8 +72,8 @@ Valid serialization:
 geo:
   type: "maxmind"
   config:
-    path-city: PATH_TO_GeoLite2-City.mmdb
-    path-asn: PATH_TO_GeoLite2-ASN.mmdb
+    path-city: PATH_TO_CITY.mmdb # in case the level is city, city-asn, city-loc or city-loc-asn 
+    path-asn: PATH_TO_ASN.mmdb # in case the level is asn, city-asn or city-loc-asn
     level: INFO_LEVEL
 ```
 Valid info levels:
@@ -82,6 +82,9 @@ Valid info levels:
 - city-asn
 - city-loc
 - city-loc-asn
+
+Download Maxmind [https://dev.maxmind.com/geoip/geoip2/geolite2/](https://dev.maxmind.com/geoip/geoip2/geolite2/)
+
 
 ### Kafka config (consumer)
 ```yaml
