@@ -48,7 +48,7 @@
 | LostOut | Lost packets |
 | PriorSSThresh | ssthresh saved at recovery start |
 | DataSegsOut | Total number of data segments sent RFC4898 |
-| RcvSpace | |
+| RcvSpace | Default socket receive buffer size, in bytes|
+| SAcked | Selective Acknowledgments|
+| RTO | Retransmission timeouts|
 | UnAcked | |
-| SAcked | |
-| RTO | |
