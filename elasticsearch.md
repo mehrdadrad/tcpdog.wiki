@@ -80,7 +80,7 @@ Call your index pattern like tcpdog*
 We need to clone the repo to have the configurations and download the binaries as below:
 ```
 git clone https://github.com/mehrdadrad/tcpdog.git
-cd scripts/examples/grpc_elasticsearch
+cd scripts/examples/grpc_elastic
 curl -sL https://github.com/mehrdadrad/tcpdog/releases/latest/download/tcpdog -o tcpdog
 curl -sL https://github.com/mehrdadrad/tcpdog/releases/latest/download/tcpdog-server -o tcpdog
 chmod +x tcpdog
