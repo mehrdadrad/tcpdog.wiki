@@ -7,10 +7,10 @@
 |Go | 1.15.8 |
 
 ### Decoder benchmark with single CPU core
-|  TCP Fields# | ns/op |
-| ------------- | ------------- |
-| 6 | 524 |
-| 9 |  694 |
+|  TCP Fields# | ns / op | ns / field |
+| ---- | ---- | ---- |
+| 6 | 524 | 87 |
+| 9 |  694 | 77 |
 ```
 GOMAXPROCS=1 go test -bench=.
 goos: linux
