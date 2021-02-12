@@ -82,7 +82,7 @@ We need to clone the repo to have the configurations and download the binaries a
 git clone https://github.com/mehrdadrad/tcpdog.git
 cd scripts/examples/grpc_elastic
 curl -sL https://github.com/mehrdadrad/tcpdog/releases/latest/download/tcpdog -o tcpdog
-curl -sL https://github.com/mehrdadrad/tcpdog/releases/latest/download/tcpdog-server -o tcpdog
+curl -sL https://github.com/mehrdadrad/tcpdog/releases/latest/download/tcpdog-server -o tcpdog-server
 chmod +x tcpdog
 chmod +x tcpdog-server
 ```
