@@ -7,4 +7,5 @@
 * [tls config](https://github.com/mehrdadrad/tcpdog/wiki/tls-config)
 * [influxdb](https://github.com/mehrdadrad/tcpdog/wiki/influxdb)
 * [elasticsearch](https://github.com/mehrdadrad/tcpdog/wiki/elasticsearch)
+* [clickhouse](https://github.com/mehrdadrad/tcpdog/wiki/clickhouse)
 * [benchmark](https://github.com/mehrdadrad/tcpdog/wiki/benchmark)
