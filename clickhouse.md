@@ -16,7 +16,11 @@ config:
   batchSize: BATCH_SIZE # default: 100
   flushInterval: FLUSH_INTERVAL # in seconds, default: 1
   connTimeout: CONN_TIMEOUT # in seconds, default: 300
+
+  tlsConfig: TLS_Config # TLS configuration, check TLS config page
 ```
+[TLS Config](https://github.com/mehrdadrad/tcpdog/wiki/tls-config)
+
 ### sample config
 ```yaml
 ingestion:
