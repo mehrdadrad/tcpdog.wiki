@@ -34,7 +34,7 @@ NineFields: SAddr, DAddr, BytesReceived, BytesSent, RTT, PacketsOut, AdvMSS, Tot
 |OS|Ubuntu Server 20.04 LTS |
 |Kernel| 5.4.0|
 
-3500 ns per count (with 1 and 6 fields, the results were same)
+3500 ns per count (with 1 and 6 fields, the results were identical)
 
 ```
 run_time_ns:	35034
