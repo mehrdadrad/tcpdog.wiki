@@ -1,3 +1,4 @@
+## User space
 ### Setup
 |  |  |
 | -- | -- |
@@ -24,3 +25,19 @@ ok  	github.com/mehrdadrad/tcpdog/ebpf	7.239s
 SixFields: SAddr, DAddr, BytesReceived, BytesSent, RTT, TotalRetrans
 
 NineFields: SAddr, DAddr, BytesReceived, BytesSent, RTT, PacketsOut, AdvMSS, TotalRetrans, DPort
+
+## Kernel space / eBPF stats
+### Setup
+|  |  |
+| -- | -- |
+|CPU|Intel(R) Xeon(R) Platinum 8275CL CPU @ 3.00GHz|
+|OS|Ubuntu Server 20.04 LTS |
+|Kernel| 5.4.0|
+
+3500 ns per count
+Tried with 1 and 6 fields, the results were same.
+
+```
+run_time_ns:	35034
+run_cnt:	10
+```
